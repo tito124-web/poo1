@@ -10,6 +10,7 @@ public class Main {
 		ejercico3();		
 		ejercicio4(); 
 		ejercicio5();
+		ejercico6();
 
 	}
 
@@ -73,4 +74,27 @@ public class Main {
 		System.out.println("libro2 Noches Blancas " + libro2.eslargo() );
 		System.out.println("libro3 Crimen y castigo " + libro3.eslargo() );
 	}
+	
+	public static void ejercico6() {
+		ejercicio6 calc = new ejercicio6(10, 5);
+		
+		
+		System.out.println("A = " + calc.getNum1());
+        System.out.println("B = " + calc.getNum2());
+        System.out.println("Suma:     " + calc.suma());
+        System.out.println("Resta:    " + calc.resta());
+        System.out.println("Producto: " + calc.multi());
+        System.out.println("División: " + calc.divi());
+
+        // Cambiar B con setter y probar división entre cero
+        calc.setNum2(0);
+        calc.divi();
+		
+		
+		
+		
+		
+	}
+	
+	
 }
