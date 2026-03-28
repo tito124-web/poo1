@@ -1,17 +1,71 @@
 package Encapsulacion;
 
-public class Main {
+import java.util.Scanner;
 
+public class Main {
+static Scanner scanner = new Scanner(System.in);
 	public static void main(String[] args) {
 		
 		// TODO Auto-generated method stub
-		ejercicio1 ();
-		ejercicio2();
-		ejercico3();		
-		ejercicio4(); 
-		ejercicio5();
-		ejercico6();
+		
+		int opcion;
 
+        do {
+           
+            System.out.println("1. Personas");
+            System.out.println("2. Rectangulo");
+            System.out.println("3. Producto con descuento");
+            System.out.println("4. Cuenta bancaria");
+            System.out.println("5. Libros");
+            System.out.println("6. Calculadora");
+            System.out.println("7. Fechas");
+            System.out.println("8. Salir");
+            
+            System.out.print("Elige una opcion: ");
+            opcion = scanner.nextInt();
+
+            switch (opcion) {
+                case 1:
+                    ejercicio1();
+                    pausa();
+                    break;
+                case 2:
+                    ejercicio2();
+                    pausa();
+                    break;
+                case 3:
+                    ejercico3();
+                    pausa();
+                    break;
+                case 4:
+                    ejercicio4();
+                    pausa();
+                    break;
+                case 5:
+                    ejercicio5();
+                    pausa();
+                    break;
+                case 6:
+                    ejercico6();
+                    pausa();
+                    break;
+                case 7:
+                    ejercicio7();
+                    pausa();
+                    break;
+                case 8:
+                    System.out.println("Saliendo del programa...");
+                    break;
+                default:
+                    System.out.println("Opcion no valida. Intenta de nuevo.");
+                    pausa();
+            }
+
+        } while (opcion != 8);
+
+        scanner.close();
+
+		
 	}
 
 	public static void ejercicio1 () {
@@ -86,13 +140,34 @@ public class Main {
         System.out.println("Producto: " + calc.multi());
         System.out.println("División: " + calc.divi());
 
-        // Cambiar B con setter y probar división entre cero
+        
         calc.setNum2(0);
         calc.divi();
 		
 		
 		
 		
+		
+	}
+	
+	public static void ejercicio7() {
+		
+		ejercicio7 ejem1 = new ejercicio7(13,5,2007);
+		ejercicio7 ejem2 = new ejercicio7(7,4,2003);
+		ejercicio7 ejem3 = new ejercicio7(15,2,2006);
+		
+		
+		System.out.println("la fecha es " + ejem1.toString() + ejem1.esValida());
+		System.out.println("la fecha es " + ejem2.toString() + ejem2.esValida());
+		System.out.println("la fecha es " + ejem3.toString() + ejem3.esValida());
+		
+		
+	}
+	
+	public static void pausa() {
+		
+		System.out.println("preciona cualquier tecla");
+		scanner.nextLine();
 		
 	}
 	

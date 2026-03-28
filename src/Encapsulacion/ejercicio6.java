@@ -38,7 +38,8 @@ public class ejercicio6 {
 		return num1 * num2;
 	}
 	public double divi() {
-		if (num2 == 0 ) {System.out.println("El numero no puede ser 0");}
+		if (num2 == 0 ) {System.out.println("El numero no puede ser 0");
+		return 0;}
 		 return num1 / num2;
 		
 		
